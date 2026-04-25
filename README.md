@@ -2,42 +2,45 @@
 
 > **Built for the Grind.** Premium performance wear for athletes who don't settle.
 
+**Live Demo → [https://flexora-two.vercel.app](https://flexora-two.vercel.app)**
+
 FLEXORA is a production-ready, Shopify-inspired e-commerce storefront for a premium athleisure brand targeting urban gym-goers across India and internationally. Built with a dark-mode-first aesthetic, kinetic typography, and a performance-obsessed brand identity.
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | Next.js 15 (App Router) |
-| Language | TypeScript |
-| Styling | Tailwind CSS v4 + ShadCN UI (Radix primitives) |
-| State | Zustand (cart + UI) with localStorage persistence |
-| Server State | TanStack React Query + Axios |
-| Forms | React Hook Form + Zod |
-| Animations | Framer Motion |
-| Toast | Sonner |
-| Icons | Lucide React |
-| Variant Styling | class-variance-authority + clsx + tailwind-merge |
+| Layer           | Technology                                        |
+| --------------- | ------------------------------------------------- |
+| Framework       | Next.js 15 (App Router)                           |
+| Language        | TypeScript                                        |
+| Styling         | Tailwind CSS v4 + ShadCN UI (Radix primitives)    |
+| State           | Zustand (cart + UI) with localStorage persistence |
+| Server State    | TanStack React Query + Axios                      |
+| Forms           | React Hook Form + Zod                             |
+| Animations      | Framer Motion                                     |
+| Toast           | Sonner                                            |
+| Icons           | Lucide React                                      |
+| Variant Styling | class-variance-authority + clsx + tailwind-merge  |
 
 ---
 
 ## Brand Identity
 
-| Token | Value | Usage |
-|---|---|---|
-| Primary | `#0A0A0A` Matte Black | 60% — backgrounds, cards |
-| Secondary | `#F0EDE8` Chalk White | 30% — text, surfaces |
-| Accent | `#E8FF00` Electric Lime | 10% — CTAs, badges, highlights |
-| Heading font | Space Grotesk | All headings |
-| Body font | Inter | Body copy, UI |
+| Token        | Value                   | Usage                          |
+| ------------ | ----------------------- | ------------------------------ |
+| Primary      | `#0A0A0A` Matte Black   | 60% — backgrounds, cards       |
+| Secondary    | `#F0EDE8` Chalk White   | 30% — text, surfaces           |
+| Accent       | `#E8FF00` Electric Lime | 10% — CTAs, badges, highlights |
+| Heading font | Space Grotesk           | All headings                   |
+| Body font    | Inter                   | Body copy, UI                  |
 
 ---
 
 ## Features
 
 ### Storefront
+
 - Dark-mode-first with light mode toggle
 - Framer Motion page transitions and scroll-triggered reveals
 - Sticky responsive navbar with cart badge
@@ -46,6 +49,7 @@ FLEXORA is a production-ready, Shopify-inspired e-commerce storefront for a prem
 - Full homepage with 12 structured sections
 
 ### Product Catalogue (8 Products)
+
 - ProFlex Compression Tights Men — ₹1,299
 - AeroFit Training Shorts Men — ₹899
 - CoreLift Sports Bra Women — ₹799
@@ -58,6 +62,7 @@ FLEXORA is a production-ready, Shopify-inspired e-commerce storefront for a prem
 Each product includes: size variants (XS–XXL), colour variants (2–3), product labels (Best Seller / New Drop / Sale), benefit-led descriptions, and collection mapping.
 
 ### Cart & Checkout
+
 - Slide-out cart drawer with item list, subtotal, and upsell row
 - Full Zustand cart state (add / remove / update qty / clear) persisted to localStorage
 - Discount code validation (FLEX15, FREESHIP, BUNDLE20, NEWDROP10)
@@ -66,6 +71,7 @@ Each product includes: size variants (XS–XXL), colour variants (2–3), produc
 - Order confirmation screen with order number
 
 ### PDP (Product Detail Page)
+
 - Image gallery with hero / detail / on-body / lifestyle slots
 - Size selector with size guide modal (XS–XXL, cm + inches)
 - Colour picker
@@ -75,18 +81,20 @@ Each product includes: size variants (XS–XXL), colour variants (2–3), produc
 - Fabric technology accordion
 
 ### Other Pages
+
 - `/collections` — all collections grid
 - `/collections/[slug]` — filtered + sortable product grid with skeleton loaders
 - `/wishlist` — heart-icon wishlist, persisted to localStorage
 - `/pages/contact`, `/pages/privacy`, `/pages/terms`, `/pages/shipping`, `/pages/size-guide`
 
 ### Discount Codes
-| Code | Type | Details |
-|---|---|---|
-| `FLEX15` | 15% off | Min order ₹999 |
-| `FREESHIP` | Free shipping | Waives shipping fee |
-| `BUNDLE20` | 20% off | Requires 2+ items |
-| `NEWDROP10` | 10% off | On New Drop products only |
+
+| Code        | Type          | Details                   |
+| ----------- | ------------- | ------------------------- |
+| `FLEX15`    | 15% off       | Min order ₹999            |
+| `FREESHIP`  | Free shipping | Waives shipping fee       |
+| `BUNDLE20`  | 20% off       | Requires 2+ items         |
+| `NEWDROP10` | 10% off       | On New Drop products only |
 
 ---
 
@@ -121,6 +129,7 @@ flexora/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js 18+
 - npm / yarn / pnpm
 
@@ -150,13 +159,16 @@ npm start
 No external API keys are required — all product data is mocked. For production you would add:
 
 ```env
-# Example (not required for local dev)
-NEXT_PUBLIC_SITE_URL=https://your-domain.com
+NEXT_PUBLIC_SITE_URL=https://flexora-two.vercel.app
 ```
 
 ---
 
 ## Deployment
+
+### Live URL
+
+**[https://flexora-two.vercel.app](https://flexora-two.vercel.app)**
 
 ### Vercel (Recommended)
 
@@ -172,8 +184,8 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.com
 
 ## License
 
-MIT — free to use, modify, and deploy.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-*Made with sweat in India 🇮🇳*
+_Made with sweat in India 🇮🇳_
